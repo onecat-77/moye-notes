@@ -14,7 +14,10 @@ Moye Notes Pro is an independent Obsidian plugin by OneCat. Start a paged notebo
 **Input:** Write with Apple Pencil, a graphics tablet, another compatible stylus, a mouse, or your finger. Mouse and finger input aren't pressure-sensitive. Stylus pressure and gesture support vary by device and operating system.  
 **HarmonyOS:** Moye's PDF annotation feature is currently unavailable on HarmonyOS due to browser engine compatibility and related issues.
 
-![Moye Library home, with notebooks, PDFs, and Markdown notes](./assets/moye-library-en.png)
+<p align="center">
+  <a href="./assets/synapse-en.gif"><img src="./assets/synapse-en.gif" alt="Chemical synapse: place shapes, write, scribble to erase, and tap study tape to reveal the answer" width="48%"></a>
+  <a href="./assets/hold-to-shape-en.gif"><img src="./assets/hold-to-shape-en.gif" alt="Draw a line and an arc by hand, then hold to snap them into shape" width="48%"></a>
+</p>
 
 ## What can Moye Notes Pro do?
 
@@ -47,12 +50,6 @@ When a new version is available, Moye shows an update notice when you open its h
 ---
 
 ## Handwriting tools
-
-![A Moye notebook page with its paper and handwriting tools](./handwriting.png)
-
-![Chemical synapse: place shapes, write, scribble to erase, and tap study tape to reveal the answer](./assets/synapse-en.gif)
-
-![Draw a line and an arc by hand, then hold to snap them into shape](./assets/hold-to-shape-en.gif)
 
 | Tool | How to use it |
 | --- | --- |
@@ -90,6 +87,8 @@ Open an existing Markdown note in Obsidian and select the Moye icon at the top, 
 Once saved, annotations are visible in **Reading view and Live Preview** without having to reopen annotation mode. Hide them if you just want to read the note. To edit the source text, exit annotation mode first. Editing a paragraph or resizing the window can change how the text wraps. If an annotation no longer lines up with its paragraph, run **Moye: Locate unattached Markdown annotations** to reattach it. You can also export the annotated note as a PDF copy.
 
 ## Library and search
+
+![Moye Library home, with notebooks, PDFs, and Markdown notes](./assets/moye-library-en.png)
 
 - **Manage your notes from one place.** Open the Moye Library from the Obsidian ribbon. Create notebooks or folders, and filter by notebooks, PDFs, Markdown notes, or favorites. Change a notebook cover or use the first page as its thumbnail so you can recognize it at a glance.
 - **Find handwritten content by keyword.** In a paged notebook, use document search to find handwriting and text objects. In a PDF, switch the search scope to annotations to find handwritten notes. Select a result to jump to it. Handwriting search runs on your device and may need a one-time resource download. If a full sentence doesn't match, try a few keywords. Search on the Library home screen looks at filenames and paths instead.
@@ -164,7 +163,10 @@ Moye is an independent third-party plugin for Obsidian, developed by OneCat. Thi
 **书写方式：** 支持 Apple Pencil、数位板等触控笔，也可以用鼠标或手指书写。鼠标和手指没有压感；触控笔的压感和手势表现因设备和系统而异。  
 **鸿蒙设备：** 因浏览器内核版本等问题，墨页的 PDF 批注暂不可用。
 
-![墨页笔记库：从首页打开笔记本、PDF 和 Markdown 阅读资料](./assets/moye-library-zh.png)
+<p align="center">
+  <a href="./assets/synapse-zh.gif"><img src="./assets/synapse-zh.gif" alt="突触传递：放入图形、手写、涂抹擦除、贴胶带和点开答案" width="48%"></a>
+  <a href="./assets/hold-to-shape-zh.gif"><img src="./assets/hold-to-shape-zh.gif" alt="停笔成形：手画直线和弧线，停笔后规整成形" width="48%"></a>
+</p>
 
 ## 墨页 Pro 能做什么？
 
@@ -197,12 +199,6 @@ Moye is an independent third-party plugin for Obsidian, developed by OneCat. Thi
 ---
 
 ## 专业书写
-
-![墨页手写页面：纸张与书写工具](./handwriting.png)
-
-![突触传递：放入图形、手写、涂抹擦除、贴胶带和点开答案](./assets/synapse-zh.gif)
-
-![停笔成形：手画直线和弧线，停笔后规整成形](./assets/hold-to-shape-zh.gif)
 
 | 工具 | 使用方法 |
 | --- | --- |
@@ -240,6 +236,8 @@ Moye is an independent third-party plugin for Obsidian, developed by OneCat. Thi
 批注保存后，平时在**阅读视图或编辑时的实时预览**就能查看，不用每次重新进入批注模式。只想读正文时，可以隐藏批注；想改正文时，先退出批注模式再编辑。正文增删或窗口变宽变窄，段落可能重新换行。没跟上原段落的批注，可通过「墨页：找回未定位的 Markdown 批注」重新关联。也可把带批注的笔记导出为 PDF 副本。
 
 ## 笔记库与搜索
+
+![墨页笔记库：从首页打开笔记本、PDF 和 Markdown 阅读资料](./assets/moye-library-zh.png)
 
 - **从一个首页管理资料。** 从 Obsidian 功能区打开墨页笔记库，可以新建笔记和文件夹，筛选笔记、PDF、Markdown 或收藏。给笔记换封面，也可把首页切成「第一页预览」，用缩略图找熟悉的那一页。
 - **用关键词找回手写。** 在分页笔记中打开文档搜索，可查找手写内容和文字对象；在 PDF 中切到「批注文字」，可查找手写批注。点结果可以定位。手写搜索用本地识别，第一次可能需要下载识别资源；长句没搜到时，换成几个关键字更容易找到。首页搜索是按文件名和路径找资料。
